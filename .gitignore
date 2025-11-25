@@ -1,0 +1,60 @@
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+env.bak/
+
+# Python cache / bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Installer / pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# PyInstaller
+*.spec
+
+# Pytest / testing
+.pytest_cache/
+
+# Mypy
+.mypy_cache/
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment files (secrets)
+.env
+.env.*
+.env.local
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and coverage
+*.log
+htmlcov/
+.coverage
+
+# Temporary files
+*~
+
+# Selenium / webdriver-manager logs
+selenium-debug.log

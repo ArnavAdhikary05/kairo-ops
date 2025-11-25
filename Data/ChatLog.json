@@ -1,0 +1,34 @@
+[
+    {
+        "role": "user",
+        "content": "What's your name?"
+    },
+    {
+        "role": "assistant",
+        "content": "Hi Arnab, my name is Kairo."
+    },
+    {
+        "role": "user",
+        "content": "What is my name?"
+    },
+    {
+        "role": "assistant",
+        "content": "Your name is Arnab."
+    },
+    {
+        "role": "user",
+        "content": "What is the current date?"
+    },
+    {
+        "role": "assistant",
+        "content": "Tuesday, 25\u202fNovember\u202f2025."
+    },
+    {
+        "role": "user",
+        "content": "And what is the current time?"
+    },
+    {
+        "role": "assistant",
+        "content": "It\u2019s 11:34\u202fAM."
+    }
+]
